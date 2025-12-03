@@ -1,0 +1,6 @@
+@import "tailwindcss";
+
+/* Optional global style */
+body {
+  @apply bg-slate-900 text-white antialiased;
+}
